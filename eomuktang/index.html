@@ -11,7 +11,7 @@
       background: #fcf8f0;
       color: #242019;
       line-height: 1.65;
-      padding: 16px 14px 52px;
+      padding: 16px 14px 56px;
     }
     .wrap { max-width: 500px; margin: 0 auto; }
     .disclosure-top {
@@ -47,7 +47,7 @@
       border: 1px solid #f0e6d2;
     }
     .section h2 { font-size: 17.5px; font-weight: 800; margin-bottom: 12px; }
-    .sub-label { font-size: 12.5px; font-weight: 700; color: #8c7b60; margin: 10px 0 8px; }
+    .sub-label { font-size: 12.5px; font-weight: 700; color: #8c7b60; margin: 12px 0 8px; }
     .ing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .ing {
       background: #faf5ea;
@@ -56,15 +56,6 @@
       font-size: 13.5px;
       font-weight: 600;
       color: #3d3428;
-    }
-    .ing-secret {
-      background: #fff1d6;
-      border: 1.5px solid #c97312;
-      color: #8a4906;
-      text-decoration: none;
-      font-weight: 800;
-      display: block;
-      text-align: center;
     }
     .step { display: flex; gap: 11px; align-items: flex-start; margin-bottom: 13px; }
     .step:last-child { margin-bottom: 0; }
@@ -82,17 +73,6 @@
       margin-top: 2px;
     }
     .step-text { font-size: 14px; color: #2e2922; }
-    .tip {
-      margin-top: 6px;
-      display: inline-block;
-      background: #fff2dc;
-      color: #9e5306;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 9px;
-      text-decoration: none;
-    }
     .points { list-style: none; display: grid; gap: 8px; }
     .points li {
       background: #faf5ea;
@@ -101,24 +81,32 @@
       font-size: 13.5px;
       font-weight: 600;
     }
-    .opt-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 10px; }
-    .opt-btn {
-      display: block;
-      text-decoration: none;
-      text-align: center;
-      background: #b56009;
-      color: #fff;
-      font-size: 13px;
-      font-weight: 800;
-      padding: 11px 4px;
-      border-radius: 12px;
-    }
-    .opt-btn.alt {
+
+    .ready-box {
       background: #fffaf0;
-      border: 1.5px solid #c97312;
-      color: #8a4906;
+      border: 1.5px solid #e4c99d;
+      border-radius: 22px;
+      padding: 20px 18px;
+      margin-top: 16px;
     }
-    .back { display: block; text-align: center; margin-top: 16px; font-size: 13px; color: #7d7061; text-decoration: none; }
+    .ready-box h2 { font-size: 17px; font-weight: 800; color: #8a4906; margin-bottom: 6px; }
+    .ready-box p { font-size: 13px; color: #6e5f48; margin-bottom: 12px; }
+    .link-list { display: grid; gap: 8px; }
+    .link-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      background: #ffffff;
+      border: 1.5px solid #ead5b2;
+      border-radius: 14px;
+      padding: 13px 14px;
+      color: #242019;
+    }
+    .link-item strong { font-size: 14px; display: block; }
+    .link-item span { font-size: 12px; color: #827057; }
+    .link-go { font-size: 13px; font-weight: 800; color: #b56009; white-space: nowrap; margin-left: 8px; }
+    .back { display: block; text-align: center; margin-top: 18px; font-size: 13px; color: #7d7061; text-decoration: none; }
   </style>
 </head>
 <body>
@@ -129,32 +117,31 @@
 
     <div class="hero">
       <h1>🍢 포장마차 부산 어묵탕<br />황금비율 레시피</h1>
-      <p>시원한 무·대파 채수 · 어묵 탱글하게 끓이는 타이밍</p>
+      <p>시원한 멸치·다시마 육수 · 어묵 탱글하게 끓이는 타이밍</p>
       <div class="tags">
         <span class="tag">♨️ 칼칼·시원</span>
         <span class="tag">🍢 퍼지지 않는 어묵</span>
-        <span class="tag">🍜 우동·물떡 꿀조합</span>
+        <span class="tag">🥣 찍어먹는 간장 비법</span>
       </div>
     </div>
 
     <div class="section">
-      <h2>🛒 재료</h2>
-      <div class="sub-label">시원한 채수 &amp; 토핑</div>
+      <h2>🛒 기본 재료 (2~3인분)</h2>
       <div class="ing-grid">
+        <div class="ing">🍢 모둠 어묵 300~400g</div>
         <div class="ing">🥕 무 1토막 (나박썰기)</div>
-        <div class="ing">🧅 양파 1/4개 (통째)</div>
-        <div class="ing">🥬 대파 뿌리·줄기 1대</div>
-        <div class="ing">🌶️ 청양고추 1개</div>
-        <div class="ing">💧 물 600ml</div>
-        <div class="ing">🧂 국간장 1/2큰술 · 후추</div>
+        <div class="ing">🧅 양파 1/2개</div>
+        <div class="ing">🥬 대파 1대</div>
+        <div class="ing">🌶️ 청양고추 1~2개</div>
+        <div class="ing">💧 물 1L</div>
       </div>
 
-      <div class="sub-label">국물·식감의 핵심</div>
+      <div class="sub-label">깊은 육수 &amp; 밑간</div>
       <div class="ing-grid">
-        <div class="ing">🧄 다진마늘 1/2큰술</div>
-        <div class="ing">🍶 미림 1큰술 (깔끔함)</div>
-        <div class="ing">🍜 우동사리·떡 (선택)</div>
-        <a class="ing ing-secret" href="https://link.coupang.com/a/jOQD3N7VEi" target="_blank" rel="noopener noreferrer">✨ 핵심재료 보기 ↗</a>
+        <div class="ing">🐟 국물용 멸치 10마리</div>
+        <div class="ing">🌿 다시마 1장 (5×5cm)</div>
+        <div class="ing">🍶 국간장 2큰술</div>
+        <div class="ing">🫙 맛술 1큰술 · 후추</div>
       </div>
     </div>
 
@@ -162,37 +149,63 @@
       <h2>👨‍🍳 만드는 방법</h2>
       <div class="step">
         <div class="num">1</div>
-        <div class="step-text">냄비에 <strong>물 600ml + 나박 썬 무 + 양파 + 대파 뿌리</strong>를 넣고 중강불로 5분간 끓여 시원한 채수를 내세요.</div>
+        <div class="step-text">냄비에 <strong>물 1L + 멸치(내장 제거) + 다시마 + 무 + 양파</strong>를 넣고 끓어오르면 <strong>다시마는 먼저 건져낸 뒤</strong> 중약불로 10분간 더 우려주세요.</div>
       </div>
       <div class="step">
         <div class="num">2</div>
-        <div class="step-text">
-          채소 단맛이 우러나면 <strong>✨ 핵심재료(부산 어묵 &amp; 동봉 육수소스)</strong>와 미림 1큰술을 넣고 <strong>딱 3~4분만</strong> 끓이세요.
-          <br />
-          <a class="tip" href="https://link.coupang.com/a/jOQD3N7VEi" target="_blank" rel="noopener noreferrer">💡 어묵·육수 핵심재료 보기 →</a>
-        </div>
+        <div class="step-text">멸치와 양파를 건져내고, 국간장 2큰술·맛술 1큰술로 기본 간을 맞춘 뒤 어묵을 꼬치에 끼워 넣어주세요.</div>
       </div>
       <div class="step">
         <div class="num">3</div>
-        <div class="step-text">불을 끄기 1분 전에 송송 썬 대파·청양고추·후추 톡톡 올리고, 싱거우면 국간장 1/2큰술로 맞추면 포장마차 어묵탕 완성!</div>
+        <div class="step-text">어묵이 퍼지지 않게 <strong>딱 3~4분만</strong> 중불에서 끓이고, 마지막 1분에 대파·청양고추·후추를 올려 마무리하세요.</div>
       </div>
       <div class="step">
         <div class="num">4</div>
-        <div class="step-text"><strong>찍어 먹는 간장 비법</strong>: 진간장 2 + 식초 1 + 연와사비 약간 + 양파 잘게 다져 올리면 진짜 가게 맛 그대로예요.</div>
+        <div class="step-text"><strong>찍어 먹는 간장 비법</strong>: 진간장 2 + 식초 1 + 연와사비 약간 + 다진 양파를 올리면 포장마차 맛 그대로예요!</div>
       </div>
     </div>
 
     <div class="section">
-      <h2>✅ 안 불고 맛있게 끓이는 포인트</h2>
+      <h2>✅ 실패 없는 포인트</h2>
       <ul class="points">
-        <li>⏱️ 어묵은 오래 끓이면 퍼져요 — 마지막 3~4분만 넣는 게 핵심!</li>
-        <li>🥕 무를 먼저 5분만 끓여도 국물 시원함이 두 배로 달라져요</li>
-        <li>🌶️ 청양고추는 씨를 빼고 넣으면 아이들도 칼칼하게 잘 먹어요</li>
+        <li>🌿 다시마는 물이 끓기 직전에 건져내야 국물이 떫지 않고 맑아요</li>
+        <li>⏱️ 어묵은 기름기를 뜨거운 물에 살짝 헹군 뒤 마지막 3~4분만 끓이세요</li>
+        <li>🌶️ 청양고추 씨를 빼고 넣으면 아이들도 칼칼·시원하게 잘 먹어요</li>
       </ul>
-      <div class="opt-row">
-        <a class="opt-btn" href="https://link.coupang.com/a/jOQ16hDKyy" target="_blank" rel="noopener noreferrer">3개입 보기</a>
-        <a class="opt-btn alt" href="https://link.coupang.com/a/jOQ16m4rSu" target="_blank" rel="noopener noreferrer">5개입 보기</a>
-        <a class="opt-btn alt" href="https://link.coupang.com/a/jOQ16sqvu1" target="_blank" rel="noopener noreferrer">10개입 보기</a>
+    </div>
+
+    <div class="ready-box">
+      <h2>⏱️ 시간 없을 땐? 바로 끓이는 부산 어묵탕 완제품</h2>
+      <p>육수 따로 낼 필요 없이 어묵·소스가 한 번에 들어 있어요. 무·대파만 조금 더 넣으면 끝!</p>
+      <div class="link-list">
+        <a class="link-item" href="https://link.coupang.com/a/jOQD3N7VEi">
+          <div>
+            <strong>🍢 부산 꼬치 어묵탕 (대표 상품)</strong>
+            <span>어묵 + 동봉 육수소스 구성</span>
+          </div>
+          <span class="link-go">보러가기 →</span>
+        </a>
+        <a class="link-item" href="https://link.coupang.com/a/jOQ16hDKyy">
+          <div>
+            <strong>🍢 부산 꼬치 어묵탕 3개입</strong>
+            <span>간편 쟁여두기 · 소량 구성</span>
+          </div>
+          <span class="link-go">보러가기 →</span>
+        </a>
+        <a class="link-item" href="https://link.coupang.com/a/jOQ16m4rSu">
+          <div>
+            <strong>🍢 부산 꼬치 어묵탕 5개입</strong>
+            <span>가족 간식 · 겨울 상비용</span>
+          </div>
+          <span class="link-go">보러가기 →</span>
+        </a>
+        <a class="link-item" href="https://link.coupang.com/a/jOQ16sqvu1">
+          <div>
+            <strong>🍢 부산 꼬치 어묵탕 10개입</strong>
+            <span>대가족 · 캠핑·모임용 대용량</span>
+          </div>
+          <span class="link-go">보러가기 →</span>
+        </a>
       </div>
     </div>
 

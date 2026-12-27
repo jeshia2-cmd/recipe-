@@ -11,7 +11,7 @@
       background: #fcf5f2;
       color: #241e1c;
       line-height: 1.65;
-      padding: 16px 14px 52px;
+      padding: 16px 14px 56px;
     }
     .wrap { max-width: 500px; margin: 0 auto; }
     .disclosure-top {
@@ -47,7 +47,7 @@
       border: 1px solid #f2e2dc;
     }
     .section h2 { font-size: 17.5px; font-weight: 800; margin-bottom: 12px; }
-    .sub-label { font-size: 12.5px; font-weight: 700; color: #8c766e; margin: 10px 0 8px; }
+    .sub-label { font-size: 12.5px; font-weight: 700; color: #8c766e; margin: 12px 0 8px; }
     .ing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .ing {
       background: #faf4f1;
@@ -56,15 +56,6 @@
       font-size: 13.5px;
       font-weight: 600;
       color: #3c312e;
-    }
-    .ing-secret {
-      background: #fff0e8;
-      border: 1.5px solid #d94127;
-      color: #9e2210;
-      text-decoration: none;
-      font-weight: 800;
-      display: block;
-      text-align: center;
     }
     .step { display: flex; gap: 11px; align-items: flex-start; margin-bottom: 13px; }
     .step:last-child { margin-bottom: 0; }
@@ -82,17 +73,6 @@
       margin-top: 2px;
     }
     .step-text { font-size: 14px; color: #2f2826; }
-    .tip {
-      margin-top: 6px;
-      display: inline-block;
-      background: #fff1eb;
-      color: #b82c14;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 9px;
-      text-decoration: none;
-    }
     .points { list-style: none; display: grid; gap: 8px; }
     .points li {
       background: #faf4f1;
@@ -101,24 +81,32 @@
       font-size: 13.5px;
       font-weight: 600;
     }
-    .opt-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
-    .opt-btn {
-      display: block;
+
+    .ready-box {
+      background: #fff9f6;
+      border: 1.5px solid #e6bfb2;
+      border-radius: 22px;
+      padding: 20px 18px;
+      margin-top: 16px;
+    }
+    .ready-box h2 { font-size: 17px; font-weight: 800; color: #9e2210; margin-bottom: 6px; }
+    .ready-box p { font-size: 13px; color: #6e5952; margin-bottom: 12px; }
+    .link-list { display: grid; gap: 8px; }
+    .link-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
       text-decoration: none;
-      text-align: center;
-      background: #c9341a;
-      color: #fff;
-      font-size: 13.5px;
-      font-weight: 800;
-      padding: 12px 8px;
+      background: #ffffff;
+      border: 1.5px solid #edd0c6;
       border-radius: 14px;
+      padding: 13px 14px;
+      color: #241e1c;
     }
-    .opt-btn.alt {
-      background: #fff7f4;
-      border: 1.5px solid #d94127;
-      color: #a82712;
-    }
-    .back { display: block; text-align: center; margin-top: 16px; font-size: 13px; color: #7d6e68; text-decoration: none; }
+    .link-item strong { font-size: 14px; display: block; }
+    .link-item span { font-size: 12px; color: #8c6d63; }
+    .link-go { font-size: 13px; font-weight: 800; color: #c9341a; white-space: nowrap; margin-left: 8px; }
+    .back { display: block; text-align: center; margin-top: 18px; font-size: 13px; color: #7d6e68; text-decoration: none; }
   </style>
 </head>
 <body>
@@ -129,34 +117,33 @@
 
     <div class="hero">
       <h1>🍖 기사식당 매콤양념 뼈찜<br />황금비율 레시피</h1>
-      <p>잡내 제로 · 살 쏙 발라짐 · 마지막 볶음밥까지 완벽</p>
+      <p>잡내 제로 · 뼈에서 살이 쏙 · 마지막 볶음밥까지 완벽</p>
       <div class="tags">
-        <span class="tag">🔥 불향 양념</span>
-        <span class="tag">🍖 야들한 등뼈</span>
-        <span class="tag">🍚 볶음밥 황금비율</span>
+        <span class="tag">🔥 매콤불향</span>
+        <span class="tag">🍖 집밥 황금양념</span>
+        <span class="tag">🍚 볶음밥 필수</span>
       </div>
     </div>
 
     <div class="section">
-      <h2>🛒 재료</h2>
-      <div class="sub-label">채소 &amp; 마무리 재료</div>
+      <h2>🛒 기본 재료 (2~3인분)</h2>
       <div class="ing-grid">
-        <div class="ing">🧅 양파 1/2개 (굵게)</div>
-        <div class="ing">🥬 대파 1대 (어슷썰기)</div>
-        <div class="ing">🥔 감자 1개 (선택)</div>
-        <div class="ing">🌶️ 청양고추 1~2개</div>
-        <div class="ing">🍚 찬밥 1공기 · 김가루</div>
-        <div class="ing">🫙 참기름 1큰술</div>
+        <div class="ing">🍖 돼지 등뼈 1kg</div>
+        <div class="ing">🥔 감자 2개</div>
+        <div class="ing">🧅 양파 1/2개</div>
+        <div class="ing">🥬 대파 1대</div>
+        <div class="ing">🌶️ 청양고추 2개</div>
+        <div class="ing">🧄 통마늘 6알 · 생강 1톨</div>
       </div>
 
-      <div class="sub-label">황금비율 양념 · 추가 감칠맛</div>
+      <div class="sub-label">황금비율 양념장</div>
       <div class="ing-grid">
-        <div class="ing">🍶 진간장 1큰술</div>
-        <div class="ing">🧄 다진마늘 1큰술</div>
-        <div class="ing">🍯 올리고당 1큰술</div>
-        <div class="ing">🌶️ 고춧가루 1/2큰술</div>
-        <div class="ing">💧 물 1/2컵</div>
-        <a class="ing ing-secret" href="https://link.coupang.com/a/jOQD3JplBY" target="_blank" rel="noopener noreferrer">✨ 핵심재료 보기 ↗</a>
+        <div class="ing">🌶️ 고추장 2큰술</div>
+        <div class="ing">🌶️ 고춧가루 2큰술</div>
+        <div class="ing">🍶 진간장 4큰술</div>
+        <div class="ing">🍯 올리고당 2큰술</div>
+        <div class="ing">🧄 다진마늘 2큰술</div>
+        <div class="ing">🫙 맛술 2큰술 · 후추</div>
       </div>
     </div>
 
@@ -164,36 +151,49 @@
       <h2>👨‍🍳 만드는 방법</h2>
       <div class="step">
         <div class="num">1</div>
-        <div class="step-text">
-          깊은 팬에 <strong>✨ 핵심재료(베이스 뼈찜)</strong>와 물 1/2컵을 넣고 먼저 강불로 끓여 뼈 속까지 열을 올려주세요.
-          <br />
-          <a class="tip" href="https://link.coupang.com/a/jOQD3JplBY" target="_blank" rel="noopener noreferrer">💡 뼈찜 핵심재료 확인하기 →</a>
-        </div>
+        <div class="step-text">등뼈는 찬물에 <strong>2시간 이상</strong> 담가 핏물을 빼고, 중간에 물을 2~3번 갈아주세요. 잡내가 싹 사라져요.</div>
       </div>
       <div class="step">
         <div class="num">2</div>
-        <div class="step-text">감자를 쓸 때는 이때 같이 넣고, 위 <strong>황금비율 양념(다진마늘·고춧가루·진간장)</strong>을 취향껏 더해 10분간 중약불로 졸여주세요.</div>
+        <div class="step-text">끓는 물에 등뼈·대파 뿌리·생강·맛술을 넣고 <strong>10분간 애벌 삶기</strong>한 뒤 찬물에 깨끗이 씻어주세요.</div>
       </div>
       <div class="step">
         <div class="num">3</div>
-        <div class="step-text">국물이 자작해지면 굵게 썬 양파·대파·청양고추를 넣고 센불에서 2분만 휘리릭 볶아 아삭함과 불향을 살려주세요.</div>
+        <div class="step-text">새 냄비에 등뼈가 잠길 만큼 물 + 양념장 절반을 넣고 <strong>중약불로 40분</strong> 푹 익혀 주세요.</div>
       </div>
       <div class="step">
         <div class="num">4</div>
-        <div class="step-text">고기를 먼저 건져 드시고, 남은 양념 2~3큰술에 <strong>찬밥 + 김가루 + 참기름 1큰술</strong> 넣어 눌러 볶으면 기사식당 볶음밥 완성!</div>
+        <div class="step-text">감자와 남은 양념장을 넣고 뚜껑을 연 채 <strong>15분 더 졸인 뒤</strong>, 마지막 2분에 양파·대파·청양고추를 넣고 센불에 볶아 마무리하세요.</div>
       </div>
     </div>
 
     <div class="section">
       <h2>✅ 실패 없는 포인트</h2>
       <ul class="points">
-        <li>🧅 양파·대파는 마지막 2분에 넣어야 물이 안 생기고 진득해요</li>
-        <li>🧄 다진마늘 1큰술만 더해도 전문점 감칠맛이 확 살아나요</li>
-        <li>🍳 양념 졸일 때 뚜껑 열고 졸이면 불향·농도가 딱 맞아요</li>
+        <li>🍖 애벌 삶기 후 찬물 세척이 잡내 제거의 90%예요</li>
+        <li>🍳 마지막 볶음밥: 남은 양념 3큰술 + 찬밥 + 김가루 + 참기름 1큰술</li>
+        <li>⏱️ 핏물 빼고 삶는 시간이 보통 <strong>2시간 30분~3시간</strong> 걸려요</li>
       </ul>
-      <div class="opt-row">
-        <a class="opt-btn" href="https://link.coupang.com/a/jOQD3JplBY" target="_blank" rel="noopener noreferrer">✨ 핵심재료 1kg 보기 →</a>
-        <a class="opt-btn alt" href="https://link.coupang.com/a/jOQ16dLc1A" target="_blank" rel="noopener noreferrer">2kg 대용량 보기 →</a>
+    </div>
+
+    <div class="ready-box">
+      <h2>⏱️ 시간 없을 땐? 바로 끓이는 뼈찜 완제품</h2>
+      <p>핏물 빼기·양념 숙성이 이미 끝난 제품으로, 대파·감자만 넣어 10분이면 완성돼요!</p>
+      <div class="link-list">
+        <a class="link-item" href="https://link.coupang.com/a/jOQD3JplBY">
+          <div>
+            <strong>🔥 최고집 매콤 뼈찜 1kg (2~3인분)</strong>
+            <span>집밥 1끼 · 간편 데우기용</span>
+          </div>
+          <span class="link-go">보러가기 →</span>
+        </a>
+        <a class="link-item" href="https://link.coupang.com/a/jOQ16dLc1A">
+          <div>
+            <strong>🔥 최고집 매콤 뼈찜 2kg (대용량)</strong>
+            <span>가족 식사 · 손님 초대용</span>
+          </div>
+          <span class="link-go">보러가기 →</span>
+        </a>
       </div>
     </div>
 
