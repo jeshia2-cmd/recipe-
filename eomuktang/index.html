@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>포장마차 10분 부산 어묵탕 레시피 🍢</title>
+  <title>포장마차 부산 어묵탕 황금비율 레시피 🍢</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -11,193 +11,150 @@
       background: #fcf8f0;
       color: #242019;
       line-height: 1.65;
-      padding: 20px 14px 56px;
+      padding: 16px 14px 52px;
     }
     .wrap { max-width: 500px; margin: 0 auto; }
+    .disclosure-top {
+      background: #f0e8d7;
+      color: #6b5e49;
+      font-size: 11px;
+      line-height: 1.45;
+      text-align: center;
+      padding: 8px 12px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
     .hero {
       background: linear-gradient(160deg, #b86a12 0%, #6f3b08 100%);
       color: #fff;
-      border-radius: 26px;
-      padding: 28px 22px 24px;
+      border-radius: 24px;
+      padding: 26px 20px 22px;
       text-align: center;
-      box-shadow: 0 12px 30px rgba(130, 72, 10, 0.22);
-      margin-bottom: 16px;
+      box-shadow: 0 12px 30px rgba(130, 72, 10, 0.2);
+      margin-bottom: 14px;
     }
-    .eyebrow {
-      display: inline-block;
-      background: rgba(255,255,255,0.18);
-      border: 1px solid rgba(255,255,255,0.28);
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 12px;
-      margin-bottom: 10px;
-    }
-    .hero h1 { font-size: 25px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.28; margin-bottom: 8px; }
+    .hero h1 { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; margin-bottom: 6px; }
     .hero p { font-size: 14px; opacity: 0.92; }
-    .tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 14px; }
+    .tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 12px; }
     .tag { background: rgba(255,255,255,0.16); padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
 
     .section {
       background: #fff;
       border-radius: 22px;
       padding: 20px 18px;
-      margin-bottom: 14px;
+      margin-bottom: 13px;
       box-shadow: 0 6px 20px rgba(45, 34, 15, 0.05);
       border: 1px solid #f0e6d2;
     }
-    .section h2 { font-size: 18px; font-weight: 800; margin-bottom: 12px; display: flex; align-items: center; gap: 6px; }
-    .ing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+    .section h2 { font-size: 17.5px; font-weight: 800; margin-bottom: 12px; }
+    .sub-label { font-size: 12.5px; font-weight: 700; color: #8c7b60; margin: 10px 0 8px; }
+    .ing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .ing {
       background: #faf5ea;
-      border-radius: 14px;
-      padding: 10px 12px;
-      font-size: 14px;
+      border-radius: 13px;
+      padding: 10px 11px;
+      font-size: 13.5px;
       font-weight: 600;
       color: #3d3428;
     }
-    .secret-box {
-      display: block;
+    .ing-secret {
+      background: #fff1d6;
+      border: 1.5px solid #c97312;
+      color: #8a4906;
       text-decoration: none;
-      background: linear-gradient(135deg, #fff9ea 0%, #ffedd1 100%);
-      border: 2px solid #c97312;
-      border-radius: 18px;
-      padding: 16px 14px;
-      text-align: center;
-      color: #7d4306;
-      margin: 12px 0 4px;
-      transition: transform 0.15s ease;
-    }
-    .secret-box:active { transform: scale(0.985); }
-    .secret-box .kicker { font-size: 12px; font-weight: 800; color: #b56009; margin-bottom: 3px; }
-    .secret-box .title { font-size: 17px; font-weight: 800; margin-bottom: 4px; }
-    .secret-box .sub { font-size: 12.5px; color: #6e4e26; margin-bottom: 10px; }
-    .btn-primary {
-      display: inline-block;
-      background: #b56009;
-      color: #fff;
-      font-size: 14px;
       font-weight: 800;
-      padding: 10px 18px;
-      border-radius: 999px;
-    }
-
-    .opt-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 10px; }
-    .opt-btn {
       display: block;
-      text-decoration: none;
       text-align: center;
-      background: #fffaf0;
-      border: 1.5px solid #e3c496;
-      color: #7d4306;
-      font-size: 12.5px;
-      font-weight: 800;
-      padding: 10px 4px;
-      border-radius: 12px;
     }
-
-    .step { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 12px; }
+    .step { display: flex; gap: 11px; align-items: flex-start; margin-bottom: 13px; }
     .step:last-child { margin-bottom: 0; }
     .num {
-      flex: 0 0 28px;
-      height: 28px;
+      flex: 0 0 26px;
+      height: 26px;
       border-radius: 50%;
       background: #b56009;
       color: #fff;
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 800;
       display: flex;
       align-items: center;
       justify-content: center;
       margin-top: 2px;
     }
-    .step-text { font-size: 14.5px; color: #2e2922; }
+    .step-text { font-size: 14px; color: #2e2922; }
     .tip {
       margin-top: 6px;
       display: inline-block;
       background: #fff2dc;
       color: #9e5306;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 700;
       padding: 4px 10px;
-      border-radius: 10px;
+      border-radius: 9px;
       text-decoration: none;
     }
-
     .points { list-style: none; display: grid; gap: 8px; }
     .points li {
       background: #faf5ea;
       padding: 10px 12px;
-      border-radius: 13px;
-      font-size: 14px;
+      border-radius: 12px;
+      font-size: 13.5px;
       font-weight: 600;
     }
-
-    .cta-bottom {
+    .opt-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 10px; }
+    .opt-btn {
       display: block;
       text-decoration: none;
+      text-align: center;
       background: #b56009;
       color: #fff;
-      text-align: center;
-      font-size: 16px;
-      font-weight: 800;
-      padding: 16px;
-      border-radius: 18px;
-      box-shadow: 0 8px 20px rgba(181, 96, 9, 0.28);
-      margin-top: 8px;
-    }
-    .back {
-      display: block;
-      text-align: center;
-      margin-top: 14px;
       font-size: 13px;
-      color: #7d7061;
-      text-decoration: none;
+      font-weight: 800;
+      padding: 11px 4px;
+      border-radius: 12px;
     }
-    .disclosure {
-      margin-top: 22px;
-      font-size: 11px;
-      color: #9c9284;
-      text-align: center;
-      line-height: 1.5;
+    .opt-btn.alt {
+      background: #fffaf0;
+      border: 1.5px solid #c97312;
+      color: #8a4906;
     }
+    .back { display: block; text-align: center; margin-top: 16px; font-size: 13px; color: #7d7061; text-decoration: none; }
   </style>
 </head>
 <body>
   <div class="wrap">
+    <div class="disclosure-top">
+      이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </div>
+
     <div class="hero">
-      <span class="eyebrow">뜨끈한 겨울 국물 · 10분 완성</span>
-      <h1>🍢 포장마차 부산 어묵탕<br />황금 레시피</h1>
-      <p>시원하고 깊은 국물 · 쫄깃한 어묵 그대로</p>
+      <h1>🍢 포장마차 부산 어묵탕<br />황금비율 레시피</h1>
+      <p>시원한 무·대파 채수 · 어묵 탱글하게 끓이는 타이밍</p>
       <div class="tags">
-        <span class="tag">♨️ 육수 따로 X</span>
-        <span class="tag">🍢 쫄깃한 부산어묵</span>
-        <span class="tag">🍜 우동사리 꿀조합</span>
+        <span class="tag">♨️ 칼칼·시원</span>
+        <span class="tag">🍢 퍼지지 않는 어묵</span>
+        <span class="tag">🍜 우동·물떡 꿀조합</span>
       </div>
     </div>
 
     <div class="section">
       <h2>🛒 재료</h2>
+      <div class="sub-label">시원한 채수 &amp; 토핑</div>
       <div class="ing-grid">
         <div class="ing">🥕 무 1토막 (나박썰기)</div>
-        <div class="ing">🥬 대파 1/2대</div>
-        <div class="ing">🌶️ 청양고추 1개 (얼큰용)</div>
-        <div class="ing">💧 물 500~600ml</div>
-        <div class="ing">🍜 우동사리·떡 (선택)</div>
-        <div class="ing">🧂 후추 톡톡</div>
+        <div class="ing">🧅 양파 1/4개 (통째)</div>
+        <div class="ing">🥬 대파 뿌리·줄기 1대</div>
+        <div class="ing">🌶️ 청양고추 1개</div>
+        <div class="ing">💧 물 600ml</div>
+        <div class="ing">🧂 국간장 1/2큰술 · 후추</div>
       </div>
 
-      <a class="secret-box" href="https://link.coupang.com/a/jOQD3N7VEi" target="_blank" rel="noopener noreferrer">
-        <div class="kicker">✨ 핵심재료 1가지 (눌러서 확인!)</div>
-        <div class="title">특제 소스까지 동봉된 부산 어묵탕</div>
-        <div class="sub">멸치·다시마 안 우려도 포장마차 국물 맛 바로 나와요!</div>
-        <span class="btn-primary">👉 쿠팡에서 핵심재료 보기</span>
-      </a>
-
-      <div class="opt-row">
-        <a class="opt-btn" href="https://link.coupang.com/a/jOQ16hDKyy" target="_blank" rel="noopener noreferrer">3개입 보기</a>
-        <a class="opt-btn" href="https://link.coupang.com/a/jOQ16m4rSu" target="_blank" rel="noopener noreferrer">5개입 보기</a>
-        <a class="opt-btn" href="https://link.coupang.com/a/jOQ16sqvu1" target="_blank" rel="noopener noreferrer">10개입 보기</a>
+      <div class="sub-label">국물·식감의 핵심</div>
+      <div class="ing-grid">
+        <div class="ing">🧄 다진마늘 1/2큰술</div>
+        <div class="ing">🍶 미림 1큰술 (깔끔함)</div>
+        <div class="ing">🍜 우동사리·떡 (선택)</div>
+        <a class="ing ing-secret" href="https://link.coupang.com/a/jOQD3N7VEi" target="_blank" rel="noopener noreferrer">✨ 핵심재료 보기 ↗</a>
       </div>
     </div>
 
@@ -205,42 +162,41 @@
       <h2>👨‍🍳 만드는 방법</h2>
       <div class="step">
         <div class="num">1</div>
-        <div class="step-text">냄비에 물 500ml + 나박 썬 무를 넣고 먼저 3분만 팔팔 끓여 시원한 맛을 우려주세요.</div>
+        <div class="step-text">냄비에 <strong>물 600ml + 나박 썬 무 + 양파 + 대파 뿌리</strong>를 넣고 중강불로 5분간 끓여 시원한 채수를 내세요.</div>
       </div>
       <div class="step">
         <div class="num">2</div>
         <div class="step-text">
-          <strong>✨ 핵심재료(부산 어묵탕 + 동봉 특제소스)</strong>를 넣고 5분간 끓여주세요.
+          채소 단맛이 우러나면 <strong>✨ 핵심재료(부산 어묵 &amp; 동봉 육수소스)</strong>와 미림 1큰술을 넣고 <strong>딱 3~4분만</strong> 끓이세요.
           <br />
-          <a class="tip" href="https://link.coupang.com/a/jOQD3N7VEi" target="_blank" rel="noopener noreferrer">💡 핵심재료 바로 확인하기 →</a>
+          <a class="tip" href="https://link.coupang.com/a/jOQD3N7VEi" target="_blank" rel="noopener noreferrer">💡 어묵·육수 핵심재료 보기 →</a>
         </div>
       </div>
       <div class="step">
         <div class="num">3</div>
-        <div class="step-text">마지막에 대파·청양고추·후추만 올리면 <strong>뜨끈한 포장마차 어묵탕 완성!</strong> (우동사리 넣으면 한 끼 뚝딱)</div>
+        <div class="step-text">불을 끄기 1분 전에 송송 썬 대파·청양고추·후추 톡톡 올리고, 싱거우면 국간장 1/2큰술로 맞추면 포장마차 어묵탕 완성!</div>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <div class="step-text"><strong>찍어 먹는 간장 비법</strong>: 진간장 2 + 식초 1 + 연와사비 약간 + 양파 잘게 다져 올리면 진짜 가게 맛 그대로예요.</div>
       </div>
     </div>
 
     <div class="section">
-      <h2>✅ 핵심재료 포인트</h2>
+      <h2>✅ 안 불고 맛있게 끓이는 포인트</h2>
       <ul class="points">
-        <li>🍢 끓여도 퍼지지 않고 탱글쫄깃한 부산 어묵 식감</li>
-        <li>♨️ 특제 국물 소스가 들어 있어 간 맞추기 실패 0%</li>
-        <li>🧒 아이들 간식·야식·술안주 어디든 10분이면 끝!</li>
-        <li>📦 230g 소포장이라 필요한 만큼만 꺼내 끓여요</li>
+        <li>⏱️ 어묵은 오래 끓이면 퍼져요 — 마지막 3~4분만 넣는 게 핵심!</li>
+        <li>🥕 무를 먼저 5분만 끓여도 국물 시원함이 두 배로 달라져요</li>
+        <li>🌶️ 청양고추는 씨를 빼고 넣으면 아이들도 칼칼하게 잘 먹어요</li>
       </ul>
+      <div class="opt-row">
+        <a class="opt-btn" href="https://link.coupang.com/a/jOQ16hDKyy" target="_blank" rel="noopener noreferrer">3개입 보기</a>
+        <a class="opt-btn alt" href="https://link.coupang.com/a/jOQ16m4rSu" target="_blank" rel="noopener noreferrer">5개입 보기</a>
+        <a class="opt-btn alt" href="https://link.coupang.com/a/jOQ16sqvu1" target="_blank" rel="noopener noreferrer">10개입 보기</a>
+      </div>
     </div>
 
-    <a class="cta-bottom" href="https://link.coupang.com/a/jOQD3N7VEi" target="_blank" rel="noopener noreferrer">
-      🛒 쿠팡에서 부산 어묵탕 바로 보기 →
-    </a>
-
     <a class="back" href="../">← 다른 레시피 더 보기</a>
-
-    <p class="disclosure">
-      이 포스팅은 쿠팡 파트너스 활동의 일환으로,<br />
-      이에 따른 일정액의 수수료를 제공받습니다.
-    </p>
   </div>
 </body>
 </html>
