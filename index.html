@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>대바기네 황금 레시피 모음 🍳</title>
+  <title>대바기네 황금 레시피 · 놀이 · 살림 모음 🍳</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -12,6 +12,7 @@
       color: #26221f;
       line-height: 1.6;
       padding: 16px 16px 48px;
+      word-break: keep-all;
     }
     .wrap { max-width: 520px; margin: 0 auto; }
     .disclosure-top {
@@ -26,39 +27,100 @@
     }
     .hero {
       text-align: center;
-      padding: 26px 20px;
+      padding: 24px 18px 20px;
       background: #ffffff;
       border-radius: 24px;
       box-shadow: 0 8px 28px rgba(45, 32, 20, 0.06);
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
-    .hero h1 { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
-    .hero p { font-size: 14px; color: #756b63; }
+    .hero h1 { font-size: 20.5px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
+    .hero p { font-size: 13.5px; color: #756b63; }
+
+    /* 카테고리 필터 탭 */
+    .tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 2px 2px 4px;
+      margin-bottom: 12px;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      flex: 0 0 auto;
+      border: 1.5px solid #e6d9ca;
+      background: #fff;
+      color: #5f554c;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 800;
+      padding: 9px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      letter-spacing: -0.01em;
+    }
+    .tab.active {
+      background: #26221f;
+      border-color: #26221f;
+      color: #fff;
+    }
+    .tabs-note { font-size: 12px; color: #8a7e72; margin: 0 2px 12px; }
+    .tabs-note strong { color: #26221f; }
+
     .card {
       display: block;
       text-decoration: none;
       color: inherit;
       background: #ffffff;
       border-radius: 22px;
-      padding: 22px;
+      padding: 20px 20px 18px;
       margin-bottom: 14px;
       box-shadow: 0 6px 22px rgba(45, 32, 20, 0.06);
       border: 1.5px solid #f0e6db;
     }
+    .card-top { display: flex; align-items: center; gap: 6px; margin-bottom: 10px; }
     .badge {
       display: inline-block;
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 800;
       padding: 4px 10px;
       border-radius: 999px;
-      margin-bottom: 10px;
     }
-    .badge-red { background: #fff0ed; color: #c93b22; }
-    .badge-amber { background: #fff7e6; color: #a86400; }
-    .card h2 { font-size: 20px; font-weight: 800; margin-bottom: 6px; }
-    .card p { font-size: 14px; color: #685f57; margin-bottom: 14px; }
-    .go { display: inline-block; font-size: 13px; font-weight: 700; color: #c93b22; }
-    .go-amber { color: #a86400; }
+    .badge-recipe { background: #fff0ed; color: #c93b22; }
+    .badge-play { background: #f1ebff; color: #5c33b3; }
+    .badge-living { background: #e7f5f2; color: #0f7a6c; }
+    .new {
+      font-size: 11px;
+      font-weight: 800;
+      color: #fff;
+      background: #26221f;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+    .card h2 { font-size: 20px; font-weight: 800; margin-bottom: 6px; letter-spacing: -0.02em; }
+    .card p { font-size: 14px; color: #685f57; margin-bottom: 10px; }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .meta-row span {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #6b6158;
+      background: #f7f1e9;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .go { display: inline-block; font-size: 13.5px; font-weight: 800; color: #c93b22; }
+    .card[data-cat="play"] .go { color: #5c33b3; }
+    .card[data-cat="living"] .go { color: #0f7a6c; }
+    .empty {
+      display: none;
+      text-align: center;
+      font-size: 13.5px;
+      color: #857a6d;
+      padding: 24px 0;
+    }
+    .foot { text-align: center; font-size: 11px; color: #9a8f84; margin-top: 18px; line-height: 1.5; }
   </style>
 </head>
 <body>
@@ -68,30 +130,95 @@
     </div>
 
     <div class="hero">
-      <h1>🍳 대바기네 황금 레시피</h1>
-      <p>실패 없는 집밥 비율 그대로!<br />레시피 속 <strong>✨ 핵심재료</strong>를 누르면 바로 확인하실 수 있어요.</p>
+      <h1>🍳 대바기네 황금 레시피 · 놀이 · 살림</h1>
+      <p>실패 없는 집밥 황금비율 + 겨울방학 아이 놀이 + 살림꿀템.<br />카테고리를 골라 보시고, 각 페이지에서 <strong>재료·준비물</strong>을 바로 확인하세요.</p>
     </div>
 
-    <a class="card" href="./ppyeojjim/">
-      <span class="badge badge-red">🔥 매콤감칠맛 · 집밥 뼈찜</span>
-      <h2>🍖 기사식당 매콤양념 뼈찜 황금비율</h2>
-      <p>양념 배임·불맛·야들한 식감 살리는 순서와 마지막 볶음밥 비법까지!</p>
+    <div class="tabs" role="tablist" aria-label="카테고리 필터">
+      <button class="tab active" type="button" data-filter="all" aria-pressed="true">전체</button>
+      <button class="tab" type="button" data-filter="recipe" aria-pressed="false">🍳 레시피</button>
+      <button class="tab" type="button" data-filter="play" aria-pressed="false">🎲 아이 놀이</button>
+      <button class="tab" type="button" data-filter="living" aria-pressed="false">🧊 살림꿀템</button>
+    </div>
+    <p class="tabs-note">지금 <strong id="count">6</strong>개 모음 · 오늘(12.29) 새 글 3개 ✨</p>
+
+    <a class="card" data-cat="recipe" href="./doenjang-pasta/">
+      <div class="card-top"><span class="badge badge-recipe">🍳 레시피</span><span class="new">NEW</span></div>
+      <h2>🍝 된장 크림 파스타</h2>
+      <p>된장 한 스푼 + 우유로 만드는 2,550만 뷰 크림 파스타 — 계량은 입맛대로!</p>
+      <div class="meta-row"><span>⏱ 15분</span><span>👥 1~2인분</span></div>
       <span class="go">레시피 &amp; 핵심재료 보기 →</span>
     </a>
 
-    <a class="card" href="./eomuktang/">
-      <span class="badge badge-amber">♨️ 포장마차 국물 · 10분 육수</span>
-      <h2>🍢 포장마차 부산 어묵탕 황금비율</h2>
-      <p>시원한 무·대파 채수와 어묵 안 불게 끓이는 타이밍 비법 공개!</p>
-      <span class="go go-amber">레시피 &amp; 핵심재료 보기 →</span>
+    <a class="card" data-cat="play" href="./magic-show-kids/">
+      <div class="card-top"><span class="badge badge-play">🎲 아이 놀이</span><span class="new">NEW</span></div>
+      <h2>🎲 어린이 매직쇼 놀이세트</h2>
+      <p>겨울방학, 초등학생도 1초 만에 따라 하는 마술로 오남매 가족 마술쇼!</p>
+      <div class="meta-row"><span>👧 초등 이상</span><span>🎩 방학 한 판 20분</span></div>
+      <span class="go">놀이 방법 &amp; 준비물 보기 →</span>
     </a>
 
-    <a class="card" href="./winter-tips/">
-      <span class="badge badge-amber">💡 꿀정보 + 쿠팡 1등 모음.zip</span>
+    <a class="card" data-cat="living" href="./freezer-halftray/">
+      <div class="card-top"><span class="badge badge-living">🧊 살림꿀템</span><span class="new">NEW</span></div>
+      <h2>🧊 냉동실 하프트레이 정리</h2>
+      <p>냉동실 안쪽 ‘사장실’ 탈출! 하프트레이 2개로 서랍 절반 살리기.</p>
+      <div class="meta-row"><span>⏱ 설치 5분</span><span>📐 대 2개 딱</span></div>
+      <span class="go">정리 팁 &amp; 꿀템 보기 →</span>
+    </a>
+
+    <a class="card" data-cat="recipe" href="./ppyeojjim/">
+      <div class="card-top"><span class="badge badge-recipe">🔥 매콤감칠맛 · 집밥 뼈찜</span></div>
+      <h2>🍖 기사식당 매콤양념 뼈찜 황금비율</h2>
+      <p>양념 배임·불맛·야들한 식감 살리는 순서와 마지막 볶음밥 비법까지!</p>
+      <div class="meta-row"><span>⏱ 2시간 30분~3시간</span><span>👥 2~3인분</span></div>
+      <span class="go">레시피 &amp; 핵심재료 보기 →</span>
+    </a>
+
+    <a class="card" data-cat="recipe" href="./eomuktang/">
+      <div class="card-top"><span class="badge badge-recipe">♨️ 포장마차 국물 · 10분 육수</span></div>
+      <h2>🍢 포장마차 부산 어묵탕 황금비율</h2>
+      <p>시원한 무·대파 채수와 어묵 안 불게 끓이는 타이밍 비법 공개!</p>
+      <div class="meta-row"><span>⏱ 육수 10분</span><span>👥 2~3인분</span></div>
+      <span class="go">레시피 &amp; 핵심재료 보기 →</span>
+    </a>
+
+    <a class="card" data-cat="living" href="./winter-tips/">
+      <div class="card-top"><span class="badge badge-living">💡 꿀정보 + 쿠팡 1등 모음.zip</span></div>
       <h2>🧣 겨울 난방비·전기세 줄이는 꿀팁 5가지</h2>
       <p>겨울 1등 먹거리 3종 + 고지서 확 줄이는 보일러 설정 체크리스트.</p>
-      <span class="go go-amber">꿀팁 &amp; 모음 보기 →</span>
+      <div class="meta-row"><span>⏱ 5분 체크</span><span>💡 팁 5가지</span></div>
+      <span class="go">꿀팁 &amp; 모음 보기 →</span>
     </a>
+
+    <p class="empty" id="empty">이 카테고리에는 아직 글이 없어요.</p>
+    <p class="foot">이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
   </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.tab');
+      var cards = document.querySelectorAll('.card');
+      var count = document.getElementById('count');
+      var empty = document.getElementById('empty');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var cat = tab.getAttribute('data-filter');
+          tabs.forEach(function (t) {
+            var on = t === tab;
+            t.classList.toggle('active', on);
+            t.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+          var shown = 0;
+          cards.forEach(function (c) {
+            var show = (cat === 'all' || c.getAttribute('data-cat') === cat);
+            c.style.display = show ? '' : 'none';
+            if (show) shown++;
+          });
+          count.textContent = shown;
+          empty.style.display = shown === 0 ? 'block' : 'none';
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

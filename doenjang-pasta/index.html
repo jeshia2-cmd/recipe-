@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>된장 크림 파스타 황금비율 레시피 🍝</title>
+  <style>
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      background: #fdf7f1;
+      color: #2a2118;
+      line-height: 1.65;
+      padding: 14px 14px 56px;
+      word-break: keep-all;
+    }
+    .wrap { max-width: 500px; margin: 0 auto; }
+    .disclosure-top {
+      background: #fff3e6;
+      color: #6b6158;
+      font-size: 11px;
+      line-height: 1.45;
+      text-align: center;
+      padding: 8px 12px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+    .hero {
+      background: linear-gradient(160deg, #c0561b 0%, #8a3a10 100%);
+      color: #fff;
+      border-radius: 24px;
+      padding: 22px 20px 20px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(160, 82, 22, 0.22);
+      margin-bottom: 14px;
+    }
+    .hero .kicker {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: rgba(255,255,255,0.18);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 { font-size: 25px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.28; }
+    .hero .hook { font-size: 14px; line-height: 1.5; opacity: 0.95; margin-top: 8px; }
+    .hero .tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 12px; }
+    .hero .tag { background: rgba(255,255,255,0.17); padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+
+    /* ⭐ 중간 CTA 구역 — 스크롤 끝까지 안 내려도 바로 보이는 영역 */
+    .cta-card {
+      background: #fff;
+      border: 2px solid #c0561b;
+      border-radius: 24px;
+      padding: 14px 14px 12px;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 26px rgba(160, 82, 22, 0.22);
+    }
+    .cta-label {
+      display: flex; align-items: center; justify-content: center; gap: 5px;
+      background: #fff3e6;
+      border-radius: 14px;
+      padding: 12px 8px;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: #8a3a10;
+      letter-spacing: -0.02em;
+      text-align: center;
+    }
+    .cta-item { padding: 12px 2px 0; }
+    .cta-item + .cta-item { border-top: 1px dashed #f2e2cf; margin-top: 12px; }
+    .cta-name { font-size: 15px; font-weight: 800; color: #2a2118; line-height: 1.4; }
+    .cta-sub { font-size: 12.5px; color: #7c7064; margin-top: 2px; }
+    .btn {
+      display: flex; align-items: center; justify-content: center;
+      width: 100%; min-height: 54px; margin-top: 10px;
+      border-radius: 15px; text-decoration: none;
+      font-size: 16.5px; font-weight: 800; letter-spacing: -0.01em;
+    }
+    .btn-main { background: #c0561b; color: #fff; box-shadow: 0 6px 16px rgba(160, 82, 22, 0.22); }
+    .btn-alt { background: #fff; color: #8a3a10; border: 1.5px solid #c0561b; }
+    .cta-opt { font-size: 12px; color: #7c7064; text-align: center; margin-top: 10px; line-height: 1.5; }
+    .cta-disc { font-size: 10.5px; color: #9a8f84; text-align: center; margin-top: 8px; line-height: 1.45; }
+
+    .section {
+      background: #fff;
+      border-radius: 22px;
+      padding: 20px 18px;
+      margin-bottom: 13px;
+      box-shadow: 0 6px 20px rgba(45, 34, 15, 0.05);
+      border: 1px solid #f2e2cf;
+    }
+    .section h2 { font-size: 17.5px; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.01em; }
+    .sub-label { font-size: 12.5px; font-weight: 700; color: #8a3a10; margin: 14px 0 8px; }
+    .ing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .ing { background: #fff3e6; border-radius: 13px; padding: 10px 11px; font-size: 13.5px; font-weight: 600; color: #3d3428; }
+    .step { display: flex; gap: 11px; align-items: flex-start; margin-bottom: 13px; }
+    .step:last-child { margin-bottom: 0; }
+    .num {
+      flex: 0 0 26px; height: 26px; border-radius: 50%;
+      background: #c0561b; color: #fff;
+      font-size: 13px; font-weight: 800;
+      display: flex; align-items: center; justify-content: center; margin-top: 2px;
+    }
+    .step-text { font-size: 14px; color: #2a2118; }
+    .points { list-style: none; display: grid; gap: 8px; }
+    .points li { background: #fff3e6; padding: 10px 12px; border-radius: 12px; font-size: 13.5px; font-weight: 600; }
+    .memo { font-size: 13px; color: #5f554b; background: #fff3e6; border-radius: 13px; padding: 11px 13px; display: grid; gap: 6px; }
+    .memo b { color: #8a3a10; }
+    .note { font-size: 12.5px; color: #857a6d; line-height: 1.6; }
+
+    /* 하단 한 줄 리마인드 CTA */
+    .cta-bottom {
+      background: #fff3e6;
+      border: 1.5px solid #c0561b;
+      border-radius: 22px;
+      padding: 16px 14px 12px;
+      text-align: center;
+      margin-top: 14px;
+    }
+    .cta-bottom .remind { font-size: 13.5px; font-weight: 800; color: #8a3a10; line-height: 1.5; }
+    .cta-bottom .btn { min-height: 50px; font-size: 15.5px; margin-top: 10px; }
+    .back { display: block; text-align: center; margin-top: 18px; font-size: 13px; font-weight: 700; color: #7d7061; text-decoration: none; }
+
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="disclosure-top">
+      이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </div>
+
+    <div class="hero">
+      <div class="kicker">🍳 오늘의 레시피 · 2026.12.29</div>
+      <h1>🍝 된장 크림 파스타</h1>
+      <p class="hook">된장, 찌개에만 넣는 거 아니었어요 — 2,550만 뷰가 반한 ‘된장 + 크림’ 조합</p>
+      <div class="tags">
+        <span class="tag">⏱ 15분</span>
+        <span class="tag">👥 1~2인분</span>
+        <span class="tag">🔥 초간단</span>
+        <span class="tag">⭐ 원본 2,550만 뷰</span>
+      </div>
+    </div>
+
+    <!-- ⭐ 중간 CTA 구역: 스크롤 맨 끝까지 내리지 않아도 바로 보이고 누를 수 있음 -->
+    <section class="cta-card" id="cta" aria-label="재료·준비물 바로 보기">
+      <div class="cta-label">🛒 재료·준비물 한 번에 보러 가기</div>
+      <div class="cta-item">
+        <div class="cta-name">청정원순창 재래식 생된장 1kg</div>
+        <div class="cta-sub">5,390원 · 로켓배송 · ⭐ 4.5 (리뷰 72,477)</div>
+        <a class="btn btn-main" href="https://link.coupang.com/a/jRBfzQlmTc" target="_blank" rel="noopener">쿠팡에서 바로 보기 →</a>
+      </div>
+      <p class="cta-opt">다른 옵션: 500g 1개 3,560원 · 2kg 1개 10,500원 · 1kg 2개 10,780원</p>
+      <p class="cta-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
+
+    <div class="section">
+      <h2>🛒 재료 (1~2인분)</h2>
+      <div class="ing-grid">
+        <div class="ing">🍝 스파게티 면 100g</div>
+        <div class="ing">🥣 된장 1큰술</div>
+        <div class="ing">🥛 우유 200ml</div>
+        <div class="ing">🧈 버터 1큰술</div>
+        <div class="ing">🧄 다진 마늘 1작은술</div>
+        <div class="ing">🍶 맛술 1큰술 (선택)</div>
+        <div class="ing">🧂 후추 넉넉히</div>
+        <div class="ing">🧀 치즈 조금 (선택)</div>
+      </div>
+
+      <div class="sub-label">📝 수진님 스타일 — 계량 조절 안내</div>
+      <div class="memo">
+        <div><b>된장은 1큰술부터.</b> 브랜드마다 짠맛이 달라서, 먼저 1큰술을 풀고 간을 본 뒤 부족하면 반 큰술씩 추가하세요.</div>
+        <div><b>더 진하게:</b> 우유 150ml + 생크림 50ml로 바꾸면 크림 파스타 느낌이 확 살아요.</div>
+        <div><b>매콤하게:</b> 고춧가루 반 작은술. 아이들과 먹을 땐 빼고 끓이세요.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>👨‍🍳 만드는 방법 (15분)</h2>
+      <div class="step">
+        <div class="num">1</div>
+        <div class="step-text">냄비에 물을 넉넉히 끓여 소금 한 꼬집 넣고, 스파게티 면을 <strong>8~10분 알단테</strong>로 삶아요. <strong>면수 반 컵</strong>은 따로 남겨두세요.</div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div class="step-text">약불에서 버터를 녹여 다진 마늘을 30초 볶고, <strong>된장 1큰술을 면수 2~3술과 함께 넣어 완전히 풀어</strong> 주세요.</div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div class="step-text">우유(또는 생크림)를 부어 <strong>약불로 2~3분</strong> 저으며 크림처럼 걸쭉해지면, 삶은 면을 넣고 버무려요. 뻑뻑하면 면수를 조금씩 추가하세요.</div>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <div class="step-text">불을 끄고 <strong>후추를 넉넉히</strong>, 치즈를 조금 뿌려 마무리. 쪽파나 파슬리를 송송 올려도 잘 어울려요.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>✅ 실패 없는 포인트</h2>
+      <ul class="points">
+        <li>🥣 된장은 꼭 면수에 먼저 풀어야 알갱이 없이 부드러워요</li>
+        <li>🥛 우유는 끓기 직전까지만! 센불에 끓이면 분리돼요</li>
+        <li>🧂 짠맛은 된장에서 다 나와요 — 소금은 간을 보고 마지막에만</li>
+        <li>🍝 면을 버무린 뒤 1분만 더 졸이면 소스가 면에 착 붙어요</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>📌 원본 &amp; 재료 메모</h2>
+      <p class="note">틱톡 <strong>@min.gu.kim</strong> 「This doenjang cream pasta」(2,550만 뷰)의 ‘된장 + 크림’ 조합에서 아이디어를 얻었어요. 원본 영상에는 레시피 전문이 없어, 된장·버터·우유·후추를 쓰는 기본 된장 크림 파스타 방식으로 정리했습니다. 집에 있는 된장의 짠기에 맞춰 계량은 입맛대로 조절해 주세요.</p>
+    </div>
+
+
+    <!-- 하단 한 줄 리마인드 CTA -->
+    <section class="cta-bottom">
+      <p class="remind">🍝 오늘 점심 재료 — 청정원순창 재래식 생된장 1kg · 5,390원</p>
+      <a class="btn btn-main" href="https://link.coupang.com/a/jRBfzQlmTc" target="_blank" rel="noopener">쿠팡에서 바로 보기 →</a>
+      <p class="cta-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
+
+    <a class="back" href="../">← 목록으로 돌아가기</a>
+
+  </div>
+</body>
+</html>

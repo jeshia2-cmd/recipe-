@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>냉동실 하프트레이 정리법 🧊</title>
+  <style>
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      background: #f4fafd;
+      color: #17212a;
+      line-height: 1.65;
+      padding: 14px 14px 56px;
+      word-break: keep-all;
+    }
+    .wrap { max-width: 500px; margin: 0 auto; }
+    .disclosure-top {
+      background: #eaf5fc;
+      color: #6b6158;
+      font-size: 11px;
+      line-height: 1.45;
+      text-align: center;
+      padding: 8px 12px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+    .hero {
+      background: linear-gradient(160deg, #2b7bb0 0%, #1b5680 100%);
+      color: #fff;
+      border-radius: 24px;
+      padding: 22px 20px 20px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(32, 105, 152, 0.2);
+      margin-bottom: 14px;
+    }
+    .hero .kicker {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: rgba(255,255,255,0.18);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 { font-size: 25px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.28; }
+    .hero .hook { font-size: 14px; line-height: 1.5; opacity: 0.95; margin-top: 8px; }
+    .hero .tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 12px; }
+    .hero .tag { background: rgba(255,255,255,0.17); padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+
+    /* ⭐ 중간 CTA 구역 — 스크롤 끝까지 안 내려도 바로 보이는 영역 */
+    .cta-card {
+      background: #fff;
+      border: 2px solid #2b7bb0;
+      border-radius: 24px;
+      padding: 14px 14px 12px;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 26px rgba(32, 105, 152, 0.2);
+    }
+    .cta-label {
+      display: flex; align-items: center; justify-content: center; gap: 5px;
+      background: #eaf5fc;
+      border-radius: 14px;
+      padding: 12px 8px;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: #1b5680;
+      letter-spacing: -0.02em;
+      text-align: center;
+    }
+    .cta-item { padding: 12px 2px 0; }
+    .cta-item + .cta-item { border-top: 1px dashed #d8e9f4; margin-top: 12px; }
+    .cta-name { font-size: 15px; font-weight: 800; color: #17212a; line-height: 1.4; }
+    .cta-sub { font-size: 12.5px; color: #7c7064; margin-top: 2px; }
+    .btn {
+      display: flex; align-items: center; justify-content: center;
+      width: 100%; min-height: 54px; margin-top: 10px;
+      border-radius: 15px; text-decoration: none;
+      font-size: 16.5px; font-weight: 800; letter-spacing: -0.01em;
+    }
+    .btn-main { background: #2b7bb0; color: #fff; box-shadow: 0 6px 16px rgba(32, 105, 152, 0.2); }
+    .btn-alt { background: #fff; color: #1b5680; border: 1.5px solid #2b7bb0; }
+    .cta-opt { font-size: 12px; color: #7c7064; text-align: center; margin-top: 10px; line-height: 1.5; }
+    .cta-disc { font-size: 10.5px; color: #9a8f84; text-align: center; margin-top: 8px; line-height: 1.45; }
+
+    .section {
+      background: #fff;
+      border-radius: 22px;
+      padding: 20px 18px;
+      margin-bottom: 13px;
+      box-shadow: 0 6px 20px rgba(45, 34, 15, 0.05);
+      border: 1px solid #d8e9f4;
+    }
+    .section h2 { font-size: 17.5px; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.01em; }
+    .sub-label { font-size: 12.5px; font-weight: 700; color: #1b5680; margin: 14px 0 8px; }
+    .ing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .ing { background: #eaf5fc; border-radius: 13px; padding: 10px 11px; font-size: 13.5px; font-weight: 600; color: #3d3428; }
+    .step { display: flex; gap: 11px; align-items: flex-start; margin-bottom: 13px; }
+    .step:last-child { margin-bottom: 0; }
+    .num {
+      flex: 0 0 26px; height: 26px; border-radius: 50%;
+      background: #2b7bb0; color: #fff;
+      font-size: 13px; font-weight: 800;
+      display: flex; align-items: center; justify-content: center; margin-top: 2px;
+    }
+    .step-text { font-size: 14px; color: #17212a; }
+    .points { list-style: none; display: grid; gap: 8px; }
+    .points li { background: #eaf5fc; padding: 10px 12px; border-radius: 12px; font-size: 13.5px; font-weight: 600; }
+    .memo { font-size: 13px; color: #5f554b; background: #eaf5fc; border-radius: 13px; padding: 11px 13px; display: grid; gap: 6px; }
+    .memo b { color: #1b5680; }
+    .note { font-size: 12.5px; color: #857a6d; line-height: 1.6; }
+
+    /* 하단 한 줄 리마인드 CTA */
+    .cta-bottom {
+      background: #eaf5fc;
+      border: 1.5px solid #2b7bb0;
+      border-radius: 22px;
+      padding: 16px 14px 12px;
+      text-align: center;
+      margin-top: 14px;
+    }
+    .cta-bottom .remind { font-size: 13.5px; font-weight: 800; color: #1b5680; line-height: 1.5; }
+    .cta-bottom .btn { min-height: 50px; font-size: 15.5px; margin-top: 10px; }
+    .back { display: block; text-align: center; margin-top: 18px; font-size: 13px; font-weight: 700; color: #7d7061; text-decoration: none; }
+
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="disclosure-top">
+      이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </div>
+
+    <div class="hero">
+      <div class="kicker">🧊 오늘의 살림꿀템 · 2026.12.29</div>
+      <h1>🧊 냉동실 하프트레이 정리</h1>
+      <p class="hook">냉동실 안쪽이 ‘사장실’이었던 분만 보세요 — 519만 뷰가 서랍 절반을 살려낸 방법</p>
+      <div class="tags">
+        <span class="tag">⏱ 설치 5분</span>
+        <span class="tag">🧊 하프트레이 대 2개 딱</span>
+        <span class="tag">⭐ 원본 519만 뷰</span>
+      </div>
+    </div>
+
+    <!-- ⭐ 중간 CTA 구역: 스크롤 맨 끝까지 내리지 않아도 바로 보이고 누를 수 있음 -->
+    <section class="cta-card" id="cta" aria-label="재료·준비물 바로 보기">
+      <div class="cta-label">🛒 재료·준비물 한 번에 보러 가기</div>
+      <div class="cta-item">
+        <div class="cta-name">실리쿡 하프트레이 5개 (대 295×166×150mm)</div>
+        <div class="cta-sub">13,200원 (개당 2,640원) · 로켓배송 · ⭐ 5.0 (리뷰 13,602)</div>
+        <a class="btn btn-main" href="https://link.coupang.com/a/jRBfAj9fxY" target="_blank" rel="noopener">쿠팡에서 바로 보기 →</a>
+      </div>
+      <p class="cta-opt">다른 옵션: 10개 24,400원 · 15개 36,600원 · 25개 61,000원</p>
+      <p class="cta-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
+
+    <div class="section">
+      <h2>🧊 이렇게 바뀌어요 (한눈에)</h2>
+      <ul class="points">
+        <li>❄️ 깊은 냉동실 서랍에 하프트레이를 나란히 2개 넣으면 2단으로 꺼내는 서랍이 돼요</li>
+        <li>🥡 안쪽까지 손이 닿아서 ‘있는데 몰라서 못 먹던’ 냉동식품이 사라져요</li>
+        <li>📐 실리쿡 하프트레이 대 사이즈(W295×D166×H150mm)가 서랍에 딱 2개 들어가요</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🔍 냉동실 정리 3가지 (519만 뷰 요약)</h2>
+      <div class="step">
+        <div class="num">1</div>
+        <div class="step-text"><strong>가공식품은 봉투 그대로</strong> — 내용물을 옮겨 담지 말고 봉투 그대로 통에 세워 넣으면 이름표를 다시 안 써도 돼요.</div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div class="step-text"><strong>지퍼백·랩은 세워서 한 줄로</strong> — 소분한 지퍼백은 평평하게 쌓지 말고, 트레이 안에 파일처럼 세워 한 줄로 꽂으세요.</div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div class="step-text"><strong>하프트레이로 깊이를 2단으로</strong> — 트레이 2개를 나란히 넣고, 자주 먹는 건 앞쪽·비상식량은 안쪽 트레이로 나누면 돼요.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>✅ 사용 팁</h2>
+      <ul class="points">
+        <li>📏 사기 전에 서랍 안쪽 가로·세로·높이를 줄자로 재서 W295×D166×H150mm와 비교하세요</li>
+        <li>🏷️ 트레이 앞면에 마스킹테이프로 이름을 써 두면 안쪽 것도 찾기 쉬워요</li>
+        <li>🧹 통째로 들어 올려 물로 헹구면 서랍 청소도 1분이면 끝</li>
+        <li>🔸 원본 영상에서는 다이소 다용도 집게(2P, 1,000원)도 함께 소개해요</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>📌 원본 메모</h2>
+      <p class="note">유튜브 쇼츠 <strong>망구미 「진짜 냉동실 정리법」</strong>(519만 회)의 3가지 정리법을 정리했어요. 영상 설명에 실리쿡 하프트레이 대 사이즈가 서랍에 딱 2개 들어간다고 안내돼 있어요.</p>
+    </div>
+
+
+    <!-- 하단 한 줄 리마인드 CTA -->
+    <section class="cta-bottom">
+      <p class="remind">🧊 냉동실 서랍에 딱 2개 — 실리쿡 하프트레이 5개 · 13,200원</p>
+      <a class="btn btn-main" href="https://link.coupang.com/a/jRBfAj9fxY" target="_blank" rel="noopener">쿠팡에서 바로 보기 →</a>
+      <p class="cta-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
+
+    <a class="back" href="../">← 목록으로 돌아가기</a>
+
+  </div>
+</body>
+</html>

@@ -5,18 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>겨울 난방비·전기세 아끼는 꿀팁 모음 🧣</title>
   <style>
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
-      background: #f7f7f5;
-      color: #232321;
+      background: #f4f8fb;
+      color: #1f262b;
       line-height: 1.65;
-      padding: 20px 14px 56px;
+      padding: 14px 14px 56px;
+      word-break: keep-all;
     }
     .wrap { max-width: 500px; margin: 0 auto; }
     .disclosure-top {
-      background: #ecece6;
-      color: #63635d;
+      background: #e9f2f8;
+      color: #6b6158;
       font-size: 11px;
       line-height: 1.45;
       text-align: center;
@@ -24,93 +26,115 @@
       border-radius: 12px;
       margin-bottom: 12px;
     }
-    .top-card {
+    .hero {
+      background: linear-gradient(160deg, #2e6b9a 0%, #1e4a6b 100%);
+      color: #fff;
+      border-radius: 24px;
+      padding: 22px 20px 20px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(30, 84, 124, 0.2);
+      margin-bottom: 14px;
+    }
+    .hero .kicker {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: rgba(255,255,255,0.18);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 { font-size: 25px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.28; }
+    .hero .hook { font-size: 14px; line-height: 1.5; opacity: 0.95; margin-top: 8px; }
+    .hero .tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 12px; }
+    .hero .tag { background: rgba(255,255,255,0.17); padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+
+    /* ⭐ 중간 CTA 구역 — 스크롤 끝까지 안 내려도 바로 보이는 영역 */
+    .cta-card {
+      background: #fff;
+      border: 2px solid #2e6b9a;
+      border-radius: 24px;
+      padding: 14px 14px 12px;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 26px rgba(30, 84, 124, 0.2);
+    }
+    .cta-label {
+      display: flex; align-items: center; justify-content: center; gap: 5px;
+      background: #e9f2f8;
+      border-radius: 14px;
+      padding: 12px 8px;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: #1e4a6b;
+      letter-spacing: -0.02em;
+      text-align: center;
+    }
+    .cta-item { padding: 12px 2px 0; }
+    .cta-item + .cta-item { border-top: 1px dashed #d9e5ee; margin-top: 12px; }
+    .cta-name { font-size: 15px; font-weight: 800; color: #1f262b; line-height: 1.4; }
+    .cta-sub { font-size: 12.5px; color: #7c7064; margin-top: 2px; }
+    .btn {
+      display: flex; align-items: center; justify-content: center;
+      width: 100%; min-height: 54px; margin-top: 10px;
+      border-radius: 15px; text-decoration: none;
+      font-size: 16.5px; font-weight: 800; letter-spacing: -0.01em;
+    }
+    .btn-main { background: #2e6b9a; color: #fff; box-shadow: 0 6px 16px rgba(30, 84, 124, 0.2); }
+    .btn-alt { background: #fff; color: #1e4a6b; border: 1.5px solid #2e6b9a; }
+    .cta-opt { font-size: 12px; color: #7c7064; text-align: center; margin-top: 10px; line-height: 1.5; }
+    .cta-disc { font-size: 10.5px; color: #9a8f84; text-align: center; margin-top: 8px; line-height: 1.45; }
+
+    .section {
       background: #fff;
       border-radius: 22px;
       padding: 20px 18px;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
-      border: 1.5px solid #f0dfd8;
-      margin-bottom: 14px;
+      margin-bottom: 13px;
+      box-shadow: 0 6px 20px rgba(45, 34, 15, 0.05);
+      border: 1px solid #d9e5ee;
     }
-    .top-card h2 {
-      font-size: 17px;
-      font-weight: 800;
-      margin-bottom: 12px;
-      letter-spacing: -0.02em;
+    .section h2 { font-size: 17.5px; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.01em; }
+    .sub-label { font-size: 12.5px; font-weight: 700; color: #1e4a6b; margin: 14px 0 8px; }
+    .ing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .ing { background: #e9f2f8; border-radius: 13px; padding: 10px 11px; font-size: 13.5px; font-weight: 600; color: #3d3428; }
+    .step { display: flex; gap: 11px; align-items: flex-start; margin-bottom: 13px; }
+    .step:last-child { margin-bottom: 0; }
+    .num {
+      flex: 0 0 26px; height: 26px; border-radius: 50%;
+      background: #2e6b9a; color: #fff;
+      font-size: 13px; font-weight: 800;
+      display: flex; align-items: center; justify-content: center; margin-top: 2px;
     }
-    .pick {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      text-decoration: none;
-      color: #232321;
-      background: #fff7f4;
-      border: 1px solid #f0d7ce;
-      border-radius: 14px;
-      padding: 13px 14px;
-      margin-bottom: 8px;
-      font-size: 14.5px;
-      font-weight: 700;
-    }
-    .pick:last-child { margin-bottom: 0; }
-    .pick span.go {
-      font-size: 12.5px;
-      color: #c93b22;
-      font-weight: 800;
-      white-space: nowrap;
-      margin-left: 8px;
-    }
+    .step-text { font-size: 14px; color: #1f262b; }
+    .points { list-style: none; display: grid; gap: 8px; }
+    .points li { background: #e9f2f8; padding: 10px 12px; border-radius: 12px; font-size: 13.5px; font-weight: 600; }
+    .memo { font-size: 13px; color: #5f554b; background: #e9f2f8; border-radius: 13px; padding: 11px 13px; display: grid; gap: 6px; }
+    .memo b { color: #1e4a6b; }
+    .note { font-size: 12.5px; color: #857a6d; line-height: 1.6; }
 
-    .info-card {
-      background: #fff;
+    /* 하단 한 줄 리마인드 CTA */
+    .cta-bottom {
+      background: #e9f2f8;
+      border: 1.5px solid #2e6b9a;
       border-radius: 22px;
-      padding: 24px 20px;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
-      border: 1px solid #e9e9e5;
+      padding: 16px 14px 12px;
+      text-align: center;
+      margin-top: 14px;
     }
-    .info-card h1 {
-      font-size: 22px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 14px;
-      line-height: 1.3;
-    }
-    .item {
-      display: flex;
-      gap: 10px;
-      padding: 11px 0;
-      border-bottom: 1px solid #f1f1ed;
-      font-size: 14.5px;
-    }
+    .cta-bottom .remind { font-size: 13.5px; font-weight: 800; color: #1e4a6b; line-height: 1.5; }
+    .cta-bottom .btn { min-height: 50px; font-size: 15.5px; margin-top: 10px; }
+    .back { display: block; text-align: center; margin-top: 18px; font-size: 13px; font-weight: 700; color: #7d7061; text-decoration: none; }
+
+    /* 기존 겨울 꿀팁 카드 스타일 유지 */
+    .info-card { background: #fff; border-radius: 22px; padding: 22px 18px; box-shadow: 0 6px 20px rgba(0,0,0,0.05); border: 1px solid #d9e5ee; }
+    .info-card h2 { font-size: 18px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; line-height: 1.35; }
+    .item { display: flex; gap: 10px; padding: 11px 0; border-bottom: 1px solid #f1f1ed; font-size: 14.5px; }
     .item:last-of-type { border-bottom: none; }
     .chk { flex: 0 0 auto; font-size: 16px; }
     .item strong { display: block; margin-bottom: 2px; font-weight: 800; }
     .item span { color: #5b5b56; font-size: 13.5px; }
-    .tip-box {
-      margin-top: 16px;
-      background: #fff8eb;
-      border: 1px solid #f2dfc0;
-      border-radius: 14px;
-      padding: 12px 14px;
-      font-size: 13.5px;
-      font-weight: 700;
-      color: #7d5210;
-    }
-    .back {
-      display: block;
-      text-align: center;
-      margin-top: 16px;
-      font-size: 13px;
-      color: #7a7a74;
-      text-decoration: none;
-    }
-    .disclosure {
-      margin-top: 18px;
-      font-size: 11px;
-      color: #969690;
-      text-align: center;
-      line-height: 1.5;
-    }
+    .tip-box { margin-top: 16px; background: #e9f2f8; border: 1px solid #d9e5ee; border-radius: 14px; padding: 12px 14px; font-size: 13.5px; font-weight: 700; color: #1e4a6b; }
+
+
   </style>
 </head>
 <body>
@@ -118,24 +142,42 @@
     <div class="disclosure-top">
       이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
     </div>
-    <div class="top-card">
-      <h2>💗 겨울 집콕 1등 먹거리 모음.zip</h2>
-      <a class="pick" href="https://link.coupang.com/a/jOQD3N7VEi" target="_blank" rel="noopener noreferrer">
-        <span>🍢 포장마차 부산 어묵탕 (특제소스 동봉)</span>
-        <span class="go">👈 클릭</span>
-      </a>
-      <a class="pick" href="https://link.coupang.com/a/jOQD3JplBY" target="_blank" rel="noopener noreferrer">
-        <span>🍖 기사식당 매콤양념 뼈찜 (1kg·2kg)</span>
-        <span class="go">👈 클릭</span>
-      </a>
-      <a class="pick" href="https://link.coupang.com/a/jOQD3SfeuG" target="_blank" rel="noopener noreferrer">
-        <span>🍓 GAP 특대과 홍희 왕딸기</span>
-        <span class="go">👈 클릭</span>
-      </a>
+
+    <div class="hero">
+      <div class="kicker">🧊 겨울 살림꿀템 · 꿀정보 모음.zip</div>
+      <h1>🧣 겨울 난방비·전기세<br />줄이는 현실 꿀팁 5가지</h1>
+      <p class="hook">고지서 나오기 전에 체크! 단열 1~2℃만 잡아도 체감이 달라져요</p>
+      <div class="tags">
+        <span class="tag">⏱ 5분 체크</span>
+        <span class="tag">💡 팁 5가지</span>
+        <span class="tag">🏠 겨울 살림</span>
+      </div>
     </div>
 
-    <div class="info-card">
-      <h1>🧣 겨울 난방비·전기세<br />줄이는 현실 꿀팁 5가지</h1>
+    <!-- ⭐ 중간 CTA 구역: 스크롤 맨 끝까지 내리지 않아도 바로 보이고 누를 수 있음 -->
+    <section class="cta-card" id="cta" aria-label="재료·준비물 바로 보기">
+      <div class="cta-label">🛒 겨울 집콕 1등 먹거리 한 번에 보러 가기</div>
+      <div class="cta-item">
+        <div class="cta-name">🍢 포장마차 부산 어묵탕 (특제소스 동봉)</div>
+        <div class="cta-sub">어묵 + 동봉 육수소스 한 번에 · 무·대파만 추가</div>
+        <a class="btn btn-main" href="https://link.coupang.com/a/jOQD3N7VEi" target="_blank" rel="noopener">쿠팡에서 바로 보기 →</a>
+      </div>
+      <div class="cta-item">
+        <div class="cta-name">🍖 기사식당 매콤양념 뼈찜 (1kg·2kg)</div>
+        <div class="cta-sub">핏물 빼기·양념 숙성 끝 · 10분 완성</div>
+        <a class="btn btn-alt" href="https://link.coupang.com/a/jOQD3JplBY" target="_blank" rel="noopener">쿠팡에서 바로 보기 →</a>
+      </div>
+      <div class="cta-item">
+        <div class="cta-name">🍓 GAP 특대과 홍희 왕딸기</div>
+        <div class="cta-sub">겨울 제철 과일 · 집콕 간식</div>
+        <a class="btn btn-alt" href="https://link.coupang.com/a/jOQD3SfeuG" target="_blank" rel="noopener">쿠팡에서 바로 보기 →</a>
+      </div>
+      <p class="cta-opt">겨울 집콕 1등 먹거리 3종이에요. 난방비 꿀팁은 이 아래에 이어져요.</p>
+      <p class="cta-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
+
+<div class="info-card">
+      <h2>🧣 겨울 난방비·전기세 줄이는 현실 꿀팁 5가지</h2>
 
       <div class="item">
         <div class="chk">✅</div>
@@ -182,7 +224,15 @@
       </div>
     </div>
 
-    <a class="back" href="../">← 대바기네 모음 전체 보기</a>
+    <!-- 하단 한 줄 리마인드 CTA -->
+    <section class="cta-bottom">
+      <p class="remind">🧣 겨울 집콕 대표 한 그릇 — 포장마차 부산 어묵탕</p>
+      <a class="btn btn-main" href="https://link.coupang.com/a/jOQD3N7VEi" target="_blank" rel="noopener">쿠팡에서 바로 보기 →</a>
+      <p class="cta-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
+
+    <a class="back" href="../">← 목록으로 돌아가기</a>
+
   </div>
 </body>
 </html>

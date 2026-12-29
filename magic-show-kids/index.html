@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>어린이 매직쇼 세트 겨울방학 놀이 🎲</title>
+  <style>
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      background: #faf6ff;
+      color: #211c2e;
+      line-height: 1.65;
+      padding: 14px 14px 56px;
+      word-break: keep-all;
+    }
+    .wrap { max-width: 500px; margin: 0 auto; }
+    .disclosure-top {
+      background: #f2ecff;
+      color: #6b6158;
+      font-size: 11px;
+      line-height: 1.45;
+      text-align: center;
+      padding: 8px 12px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+    .hero {
+      background: linear-gradient(160deg, #6b3fc4 0%, #47258f 100%);
+      color: #fff;
+      border-radius: 24px;
+      padding: 22px 20px 20px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(88, 48, 170, 0.2);
+      margin-bottom: 14px;
+    }
+    .hero .kicker {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: rgba(255,255,255,0.18);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 { font-size: 25px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.28; }
+    .hero .hook { font-size: 14px; line-height: 1.5; opacity: 0.95; margin-top: 8px; }
+    .hero .tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 12px; }
+    .hero .tag { background: rgba(255,255,255,0.17); padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+
+    /* ⭐ 중간 CTA 구역 — 스크롤 끝까지 안 내려도 바로 보이는 영역 */
+    .cta-card {
+      background: #fff;
+      border: 2px solid #6b3fc4;
+      border-radius: 24px;
+      padding: 14px 14px 12px;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 26px rgba(88, 48, 170, 0.2);
+    }
+    .cta-label {
+      display: flex; align-items: center; justify-content: center; gap: 5px;
+      background: #f2ecff;
+      border-radius: 14px;
+      padding: 12px 8px;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: #47258f;
+      letter-spacing: -0.02em;
+      text-align: center;
+    }
+    .cta-item { padding: 12px 2px 0; }
+    .cta-item + .cta-item { border-top: 1px dashed #e4daf7; margin-top: 12px; }
+    .cta-name { font-size: 15px; font-weight: 800; color: #211c2e; line-height: 1.4; }
+    .cta-sub { font-size: 12.5px; color: #7c7064; margin-top: 2px; }
+    .btn {
+      display: flex; align-items: center; justify-content: center;
+      width: 100%; min-height: 54px; margin-top: 10px;
+      border-radius: 15px; text-decoration: none;
+      font-size: 16.5px; font-weight: 800; letter-spacing: -0.01em;
+    }
+    .btn-main { background: #6b3fc4; color: #fff; box-shadow: 0 6px 16px rgba(88, 48, 170, 0.2); }
+    .btn-alt { background: #fff; color: #47258f; border: 1.5px solid #6b3fc4; }
+    .cta-opt { font-size: 12px; color: #7c7064; text-align: center; margin-top: 10px; line-height: 1.5; }
+    .cta-disc { font-size: 10.5px; color: #9a8f84; text-align: center; margin-top: 8px; line-height: 1.45; }
+
+    .section {
+      background: #fff;
+      border-radius: 22px;
+      padding: 20px 18px;
+      margin-bottom: 13px;
+      box-shadow: 0 6px 20px rgba(45, 34, 15, 0.05);
+      border: 1px solid #e4daf7;
+    }
+    .section h2 { font-size: 17.5px; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.01em; }
+    .sub-label { font-size: 12.5px; font-weight: 700; color: #47258f; margin: 14px 0 8px; }
+    .ing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .ing { background: #f2ecff; border-radius: 13px; padding: 10px 11px; font-size: 13.5px; font-weight: 600; color: #3d3428; }
+    .step { display: flex; gap: 11px; align-items: flex-start; margin-bottom: 13px; }
+    .step:last-child { margin-bottom: 0; }
+    .num {
+      flex: 0 0 26px; height: 26px; border-radius: 50%;
+      background: #6b3fc4; color: #fff;
+      font-size: 13px; font-weight: 800;
+      display: flex; align-items: center; justify-content: center; margin-top: 2px;
+    }
+    .step-text { font-size: 14px; color: #211c2e; }
+    .points { list-style: none; display: grid; gap: 8px; }
+    .points li { background: #f2ecff; padding: 10px 12px; border-radius: 12px; font-size: 13.5px; font-weight: 600; }
+    .memo { font-size: 13px; color: #5f554b; background: #f2ecff; border-radius: 13px; padding: 11px 13px; display: grid; gap: 6px; }
+    .memo b { color: #47258f; }
+    .note { font-size: 12.5px; color: #857a6d; line-height: 1.6; }
+
+    /* 하단 한 줄 리마인드 CTA */
+    .cta-bottom {
+      background: #f2ecff;
+      border: 1.5px solid #6b3fc4;
+      border-radius: 22px;
+      padding: 16px 14px 12px;
+      text-align: center;
+      margin-top: 14px;
+    }
+    .cta-bottom .remind { font-size: 13.5px; font-weight: 800; color: #47258f; line-height: 1.5; }
+    .cta-bottom .btn { min-height: 50px; font-size: 15.5px; margin-top: 10px; }
+    .back { display: block; text-align: center; margin-top: 18px; font-size: 13px; font-weight: 700; color: #7d7061; text-decoration: none; }
+
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="disclosure-top">
+      이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </div>
+
+    <div class="hero">
+      <div class="kicker">🎲 오늘의 아이 놀이 · 2026.12.29</div>
+      <h1>🎲 어린이 매직쇼 놀이세트</h1>
+      <p class="hook">초등학생도 1초 만에 배우는 마술 — 180만 뷰, 오남매 앞에서 “어떻게 한 거야?” 듣는 법</p>
+      <div class="tags">
+        <span class="tag">⏱ 방학 한 판 20분</span>
+        <span class="tag">👧 초등 이상</span>
+        <span class="tag">⭐ 원본 180만 뷰</span>
+      </div>
+    </div>
+
+    <!-- ⭐ 중간 CTA 구역: 스크롤 맨 끝까지 내리지 않아도 바로 보이고 누를 수 있음 -->
+    <section class="cta-card" id="cta" aria-label="재료·준비물 바로 보기">
+      <div class="cta-label">🛒 재료·준비물 한 번에 보러 가기</div>
+      <div class="cta-item">
+        <div class="cta-name">재미존 어린이 매직쇼 세트 마술도구, 1개</div>
+        <div class="cta-sub">8,630원 · 로켓배송 · ⭐ 4.5 (리뷰 1,056)</div>
+        <a class="btn btn-main" href="https://link.coupang.com/a/jRBfAbGN5g" target="_blank" rel="noopener">쿠팡에서 바로 보기 →</a>
+      </div>
+      <p class="cta-opt">남매 수만큼 담을 옵션: 2개 16,850원 · 3개 24,650원 · 4개 32,450원 · 5개 40,250원 · 📦 세트 구성품은 상품 페이지에서 확인해 주세요.</p>
+      <p class="cta-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
+
+    <div class="section">
+      <h2>🎩 겨울방학 마술쇼 놀이법</h2>
+      <div class="step">
+        <div class="num">1</div>
+        <div class="step-text"><strong>트릭 하나씩 맡아 익히기</strong> — 아이마다 트릭 하나씩 맡아 연습하고, 부모가 먼저 당하는 관객이 되어 주세요.</div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div class="step-text"><strong>쉬운 카드 마술부터</strong> — 초등학생도 1초 만에 따라 하는 카드 마술처럼, 손만 있으면 되는 트릭부터 시작하면 자신감이 붙어요.</div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div class="step-text"><strong>저녁 식사 뒤 가족 마술쇼</strong> — 10분 발표회를 열고, 각자 “어떻게 한 거야?”를 들어 보세요. 겨울방학 저녁이 금방 갑니다.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>✅ 방학 놀이 팁</h2>
+      <ul class="points">
+        <li>🧤 처음엔 손을 크게 보여 주는 기본 트릭부터 시작하세요</li>
+        <li>📱 트릭을 하나 익히면 영상으로 남겨 두면 다음 놀이 소재가 돼요</li>
+        <li>🎁 5남매가 각자 세트를 가지면 2개 16,850원 ~ 5개 40,250원 옵션으로 남매 수만큼 담을 수 있어요</li>
+        <li>♻️ 마술은 카드·동전·끈처럼 집에 있는 것만으로도 계속 응용돼요</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>📌 원본 메모</h2>
+      <p class="note">유튜브 쇼츠 <strong>짧지식 「초등학생도 1초만에 배우는 초간단 마술」</strong>(180만 회)에서 아이디어를 얻은 겨울방학 놀이예요. 영상 속 카드 마술 소품과 세트 구성품이 똑같은지는 화면만으로 단정하지 않았으니, 세트 구성품은 상품 페이지에서 확인해 주세요.</p>
+    </div>
+
+
+    <!-- 하단 한 줄 리마인드 CTA -->
+    <section class="cta-bottom">
+      <p class="remind">🎩 겨울방학 오남매 놀이템 — 재미존 어린이 매직쇼 세트 · 8,630원</p>
+      <a class="btn btn-main" href="https://link.coupang.com/a/jRBfAbGN5g" target="_blank" rel="noopener">쿠팡에서 바로 보기 →</a>
+      <p class="cta-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
+
+    <a class="back" href="../">← 목록으로 돌아가기</a>
+
+  </div>
+</body>
+</html>
